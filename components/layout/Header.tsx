@@ -56,7 +56,7 @@ export default function Header() {
               href={generalEnquiryLink}
               target="_blank"
               rel="noreferrer"
-              className="btn btn-whatsapp btn-small hidden md:inline-flex"
+              className="btn btn-whatsapp btn-small header-cta hidden lg:inline-flex"
             >
               <WhatsAppIcon /> Order on WhatsApp
             </a>

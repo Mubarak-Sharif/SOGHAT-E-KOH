@@ -883,3 +883,14 @@ a.hero-float:hover { border-color: var(--gold); }
 .product-card:hover::after { box-shadow: inset 0 0 0 1.5px var(--gold); }
 .category-card:hover { border-color: var(--gold); }
 .section-title { letter-spacing: 0.2px; }
+
+/* ---------- Mobile header + footer credit polish ---------- */
+@media (max-width: 1023px) {
+  .header-cta { display: none !important; }
+}
+.footer-made {
+  margin-top: 6px;
+  color: var(--beige);
+  font-size: 14px;
+}
+.footer-made strong { color: var(--gold); font-weight: 700; }

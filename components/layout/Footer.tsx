@@ -58,7 +58,12 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        © {new Date().getFullYear()} SOGHAT-E-KOH · {siteConfig.tagline} · {siteConfig.urduTagline}
+        <p>
+          © {new Date().getFullYear()} SOGHAT-E-KOH · {siteConfig.tagline} · {siteConfig.urduTagline}
+        </p>
+        <p className="footer-made">
+          Made by <strong>Mubarak Sharif</strong> <span aria-hidden="true">❤️</span>
+        </p>
       </div>
     </footer>
   );
